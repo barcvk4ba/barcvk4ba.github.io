@@ -24,224 +24,244 @@
 #
 
 events:
-  - title: First Tech Talk 2026
-    id: "2026-0001"
-    date: 2026-02-12
+  - title: First Tech Talk 2027
+    id: "2027-0001"
+    date: 2027-02-11
     start: "20:00"
     end: "21:00"
     location: Discord
 
-  - title: First Social Meeting 2026
-    id: "2026-0002"
-    date: 2026-02-14
+  - title: First Social Meeting 2027
+    id: "2027-0002"
+    date: 2027-02-13
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Amateur Licence Exams
-    id: "2026-0003"
-    date: 2026-02-14
+    id: "2027-0003"
+    date: 2027-02-13
     start: "09:30"
     end: "10:30"
     location: BARC Clubhouse, Rochedale Scout Hall
 
   - title: Social Meeting
-    id: "2026-0004"
-    date: 2026-02-28
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Special guest Marty VK4KC (Mad Dog Coils). All are welcome.
-
-  - title: Social Meeting
-    id: "2026-0005"
-    date: 2026-03-28
+    id: "2027-0004"
+    date: 2027-02-27
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Social Meeting
-    id: "2026-0006"
-    date: 2026-04-11
+    id: "2027-0005"
+    date: 2027-03-13
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Amateur Licence Exams
-    id: "2026-0007"
-    date: 2026-04-11
-    start: "09:30"
-    end: "10:30"
-    location: BARC Clubhouse, Rochedale Scout Hall
-
-  - title: Amateur Licence Exams
-    id: "2026-0008"
-    date: 2026-05-23
+    id: "2027-0006"
+    date: 2027-03-13
     start: "09:30"
     end: "10:30"
     location: BARC Clubhouse, Rochedale Scout Hall
 
   - title: Social Meeting
-    id: "2026-0009"
-    date: 2026-05-09
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Regular social gathering. All are welcome.
-
-  - title: Social Meeting
-    id: "2026-0010"
-    date: 2026-05-23
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Regular social gathering. All are welcome.
-
-  - title: Social Meeting
-    id: "2026-0011"
-    date: 2026-06-13
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Regular social gathering. All are welcome.
-
-  - title: Social Meeting
-    id: "2026-0012"
-    date: 2026-06-27
+    id: "2027-0007"
+    date: 2027-04-10
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Amateur Licence Exams
-    id: "2026-0013"
-    date: 2026-07-11
+    id: "2027-0008"
+    date: 2027-04-10
     start: "09:30"
     end: "10:30"
     location: BARC Clubhouse, Rochedale Scout Hall
 
   - title: Social Meeting
-    id: "2026-0014"
-    date: 2026-07-11
+    id: "2027-0009"
+    date: 2027-04-24
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
-  - title: Annual General Meeting
-    id: "2026-0015"
-    date: 2026-07-09
+  - title: Social Meeting
+    id: "2027-0010"
+    date: 2027-05-08
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+  - title: Amateur Licence Exams
+    id: "2027-0011"
+    date: 2027-05-08
+    start: "09:30"
+    end: "10:30"
+    location: BARC Clubhouse, Rochedale Scout Hall
+
+  - title: Social Meeting
+    id: "2027-0012"
+    date: 2027-05-22
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+
+  - title: Social Meeting
+    id: "2027-0013"
+    date: 2027-06-12
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+  - title: Amateur Licence Exams
+    id: "2027-0014"
+    date: 2027-06-12
+    start: "09:30"
+    end: "10:30"
+    location: BARC Clubhouse, Rochedale Scout Hall
+
+  - title: Social Meeting
+    id: "2027-0015"
+    date: 2027-06-26
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+  - title: Amateur Licence Exams
+    id: "2027-0016"
+    date: 2027-07-10
+    start: "09:30"
+    end: "10:30"
+    location: BARC Clubhouse, Rochedale Scout Hall
+
+  - title: Social Meeting
+    id: "2027-0017"
+    date: 2027-07-10
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+  - title: Social Meeting
+    id: "2027-0018"
+    date: 2027-07-24
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+    id: "2027-0019"
+    date: 2027-08-05
     start: "20:00"
     end: "21:00"
     location: Discord
 
+  - title: Amateur Licence Exams
+    id: "2027-0020"
+    date: 2027-08-14
+    start: "09:30"
+    end: "10:30"
+    location: BARC Clubhouse, Rochedale Scout Hall
+
   - title: Social Meeting
-    id: "2026-0016"
-    date: 2026-07-25
+    id: "2027-0021"
+    date: 2027-08-14
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+  - title: Social Meeting
+    id: "2027-0022"
+    date: 2027-08-28
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Amateur Licence Exams
-    id: "2026-0017"
-    date: 2026-08-08
+    id: "2027-0023"
+    date: 2027-09-11
     start: "09:30"
     end: "10:30"
     location: BARC Clubhouse, Rochedale Scout Hall
 
   - title: Social Meeting
-    id: "2026-0018"
-    date: 2026-08-08
+    id: "2027-0024"
+    date: 2027-09-11
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Social Meeting
-    id: "2026-0019"
-    date: 2026-08-22
+    id: "2027-0025"
+    date: 2027-09-25
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Amateur Licence Exams
-    id: "2026-0020"
-    date: 2026-09-12
+    id: "2027-0026"
+    date: 2027-10-09
     start: "09:30"
     end: "10:30"
     location: BARC Clubhouse, Rochedale Scout Hall
 
   - title: Social Meeting
-    id: "2026-0021"
-    date: 2026-09-12
+    id: "2027-0027"
+    date: 2027-10-09
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Social Meeting
-    id: "2026-0022"
-    date: 2026-09-26
+    id: "2027-0028"
+    date: 2027-10-23
+    start: "11:00"
+    end: "14:00"
+    location: BARC Clubhouse, Rochedale Scout Hall
+    description: Regular social gathering. All are welcome.
+
+  - title: Social Meeting
+    id: "2027-0029"
+    date: 2027-11-13
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Amateur Licence Exams
-    id: "2026-0023"
-    date: 2026-10-10
+    id: "2027-0030"
+    date: 2027-11-13
     start: "09:30"
     end: "10:30"
     location: BARC Clubhouse, Rochedale Scout Hall
 
   - title: Social Meeting
-    id: "2026-0024"
-    date: 2026-10-10
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Regular social gathering. All are welcome.
-
-  - title: Social Meeting
-    id: "2026-0025"
-    date: 2026-10-24
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Regular social gathering. All are welcome.
-
-  - title: Social Meeting
-    id: "2026-0026"
-    date: 2026-11-14
-    start: "11:00"
-    end: "14:00"
-    location: BARC Clubhouse, Rochedale Scout Hall
-    description: Regular social gathering. All are welcome.
-
-  - title: Amateur Licence Exams
-    id: "2026-0027"
-    date: 2026-11-14
-    start: "09:30"
-    end: "10:30"
-    location: BARC Clubhouse, Rochedale Scout Hall
-
-  - title: Social Meeting
-    id: "2026-0028"
-    date: 2026-11-28
+    id: "2027-0031"
+    date: 2027-11-27
     start: "11:00"
     end: "14:00"
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
   - title: Christmas Party
-    id: "2026-0030"
-    date: 2026-12-12
+    id: "2027-0032"
+    date: 2027-12-11
     start: "12:00"
     end: "14:00"
-    location: Club Southside, 76 Mount Gravatt Capalaba RD, Upper Mount Gravatt
+    location: TBC
     description: Christmas Party. All are welcome.
