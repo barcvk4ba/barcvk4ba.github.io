@@ -36,5 +36,5 @@ permalink: /docs/management-committee/
 </table>
 
 ## Notes
-Management Committee positions are elected at the Annual General Meeting which is held in July of each year.
+Management Committee positions are elected at the Annual General Meeting which is held in August of each year.
 
