@@ -160,6 +160,7 @@ events:
     location: BARC Clubhouse, Rochedale Scout Hall
     description: Regular social gathering. All are welcome.
 
+  - title: Annual General Meeting
     id: "2027-0019"
     date: 2027-08-05
     start: "20:00"
